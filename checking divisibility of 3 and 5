@@ -28,3 +28,10 @@ int main()
     }
         return 0;
 }
+
+/*
+OUTPUT:
+Enter x value:
+15
+15 is divisible by both 3 and 5
+*/
