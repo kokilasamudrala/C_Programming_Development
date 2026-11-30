@@ -18,8 +18,9 @@ int main()
     return 0;
 }
 
-
+/*
 Output:
 Enter n value:
 5
 Square of 5 is 25
+*/
