@@ -22,8 +22,9 @@ int main()
 }
 
 
-
+/*
 Output:
 Enter n number:
 12345
 reverseNumber=54321
+*/
