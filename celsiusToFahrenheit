@@ -21,8 +21,9 @@ int main()
 }
 
 
-
+/*
 Output:
 Enter c value:
 35
 Fahrenheit is 95.000000
+*/
