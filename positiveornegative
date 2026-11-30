@@ -23,8 +23,9 @@ int main()
     checkPositive();
 }
 
-
+/*
 Output:
 Enter n value:
 -5
 -5 is negative
+*/
