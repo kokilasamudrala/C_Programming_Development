@@ -24,8 +24,9 @@ int main()
 }
 
 
-
+/*
 Output:
 Enter a character:
 A
 A is a Vowel
+*/
