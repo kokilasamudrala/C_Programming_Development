@@ -18,8 +18,9 @@ int main()
     return 0;
 }
 
-
+/*
 Output:
 Enter x value:
 5
 Factorial of 5 is 120
+*/
