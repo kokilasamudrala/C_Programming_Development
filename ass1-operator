@@ -10,5 +10,8 @@ int main(void)
     return 0;
 } 
 
-
-Output- a is not 0   value of a is 0
+/*
+Output:
+a is not 0
+value of a is 0
+*/
