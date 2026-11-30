@@ -11,5 +11,8 @@ int main(void)
     
 } 
 
-
-Output-a is five    value of a is 5
+/*
+Output:
+a is five
+value of a is 5
+*/
