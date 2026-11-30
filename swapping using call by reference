@@ -23,7 +23,8 @@ int main()
     return 0;
 }
 
-
+/*
 Output:
 Enter two values: 10 20
 After Swapping: 20 10
+*/
