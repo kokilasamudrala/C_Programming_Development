@@ -21,8 +21,9 @@ int main()
 }
 
 
-
+/*
 Output:
 Enter n value:
 12345
 Number of Digits=5
+*/
