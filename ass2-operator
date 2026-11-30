@@ -11,5 +11,7 @@ int main(void)
     
 } 
 
-
-Output- i is not fifty
+/*
+Output:
+i is not fifty
+*/
