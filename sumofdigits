@@ -21,8 +21,9 @@ int main()
     return 0;
 }
 
-
+/*
 Output:
 Enter n number:
 12345
 Sum of Digits=15
+*/
