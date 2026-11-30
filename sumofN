@@ -17,8 +17,9 @@ int main()
     return 0;
 }
 
-
+/*
 Output:
 Enter n value:
 5
 sum of the first N natural numbers is 15
+*/
