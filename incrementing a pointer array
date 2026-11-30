@@ -22,7 +22,7 @@ int main()
 }
 
 
-
+/*
 Output:
 Enter array values:
 1
@@ -33,3 +33,4 @@ Enter array values:
 
 Array elements are:
 1 2 3 4 5
+*/
