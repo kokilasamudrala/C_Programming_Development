@@ -23,7 +23,9 @@ int gcd(int a,int b)
  }
 
 
+/*
 Output:
 Enter a,b values:
 10 12
 GCD=2
+*/
