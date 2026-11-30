@@ -23,3 +23,10 @@ int main()
     }
     return 0;
 }
+
+/*
+OUTPUT:
+Enter year:
+2024
+Leap year
+*/
