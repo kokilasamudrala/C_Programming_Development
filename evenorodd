@@ -18,6 +18,9 @@ int main()
 }
 
 
-
+/*
 Output:
+Enter a value:
+5
 5 is an odd number
+*/
